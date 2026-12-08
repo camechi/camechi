@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Hello, I'm CHUKWURA Amechi 👋</h1>
+  <h1>CHUKWURA Amechi 👋</h1>
 </div>
 
 ---
@@ -83,7 +83,7 @@ I am a **Data & Integration Architect**, with a strong interest in **DevSecOps**
 
 <div align="center">
   <strong>"Continuous learning and disciplined execution are the foundations of professional growth."</strong>
-  <br></br>
+  <br>
   <p>"Learning, while having good fun!!"</p>
 </div>
 
